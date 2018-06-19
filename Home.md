@@ -1,3 +1,3 @@
 Welcome to the measureboard wiki!
 
-![](https://imgur.com/5LYYO2j)
+[Example](https://i.imgur.com/5LYYO2j.png)
